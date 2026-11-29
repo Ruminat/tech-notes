@@ -14,7 +14,7 @@ On macOS, source [prompt-editor.sh](./Zed/prompt-editor.sh) from your Bash start
 
 #### Markdown notes and prompts
 
-Markdown wraps visually at 80 columns or the edge of a narrower pane. Format on save is disabled for Markdown.
+Markdown and plain text wrap visually at the edge of the editor pane, matching Sublime Text’s automatic wrap with no fixed column. Source code uses horizontal scrolling by default. Format on save is disabled for Markdown.
 
 Open the command palette with `Cmd+Shift+P`.
 

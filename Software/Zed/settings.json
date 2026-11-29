@@ -8,8 +8,7 @@
   "theme": "One Dark",
   "languages": {
     "Markdown": {
-      "soft_wrap": "bounded",
-      "preferred_line_length": 80,
+      "soft_wrap": "editor_width",
       "format_on_save": "off"
     }
   }
