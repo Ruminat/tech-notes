@@ -1,0 +1,98 @@
+{
+  "astraxh": {
+    "prefix": "astraxh",
+    "body": ["Astra subagent on extra high effort"]
+  },
+  "astrah": {
+    "prefix": "astrah",
+    "body": ["Astra subagent on high effort"]
+  },
+  "astram": {
+    "prefix": "astram",
+    "body": ["Astra subagent on medium effort"]
+  },
+  "solxh": {
+    "prefix": "solxh",
+    "body": ["Sol subagent on extra high effort"]
+  },
+  "solh": {
+    "prefix": "solh",
+    "body": ["Sol subagent on high effort"]
+  },
+  "solm": {
+    "prefix": "solm",
+    "body": ["Sol subagent on medium effort"]
+  },
+  "terraxh": {
+    "prefix": "terraxh",
+    "body": ["Terra subagent on extra high effort"]
+  },
+  "terrah": {
+    "prefix": "terrah",
+    "body": ["Terra subagent on high effort"]
+  },
+  "terram": {
+    "prefix": "terram",
+    "body": ["Terra subagent on medium effort"]
+  },
+  "lunaxh": {
+    "prefix": "lunaxh",
+    "body": ["Luna subagent on extra high effort"]
+  },
+  "lunah": {
+    "prefix": "lunah",
+    "body": ["Luna subagent on high effort"]
+  },
+  "lunam": {
+    "prefix": "lunam",
+    "body": ["Luna subagent on medium effort"]
+  },
+  "fablexh": {
+    "prefix": "fablexh",
+    "body": ["Fable subagent on extra high effort"]
+  },
+  "fableh": {
+    "prefix": "fableh",
+    "body": ["Fable subagent on high effort"]
+  },
+  "fablem": {
+    "prefix": "fablem",
+    "body": ["Fable subagent on medium effort"]
+  },
+  "opusxh": {
+    "prefix": "opusxh",
+    "body": ["Opus subagent on extra high effort"]
+  },
+  "opush": {
+    "prefix": "opush",
+    "body": ["Opus subagent on high effort"]
+  },
+  "opusm": {
+    "prefix": "opusm",
+    "body": ["Opus subagent on medium effort"]
+  },
+  "sonnetxh": {
+    "prefix": "sonnetxh",
+    "body": ["Sonnet subagent on extra high effort"]
+  },
+  "sonneth": {
+    "prefix": "sonneth",
+    "body": ["Sonnet subagent on high effort"]
+  },
+  "sonnetm": {
+    "prefix": "sonnetm",
+    "body": ["Sonnet subagent on medium effort"]
+  },
+  "haikuxh": {
+    "prefix": "haikuxh",
+    "body": ["Haiku subagent on extra high effort"]
+  },
+  "haikuh": {
+    "prefix": "haikuh",
+    "body": ["Haiku subagent on high effort"]
+  },
+  "haikum": {
+    "prefix": "haikum",
+    "body": ["Haiku subagent on medium effort"]
+  }
+}

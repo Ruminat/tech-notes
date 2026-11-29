@@ -19,6 +19,7 @@ Reusable AI/cursor rules distilled from real project conventions — not generic
 - Cloud storage — [Google Drive](https://drive.google.com) and [Mega](https://mega.io).
 - Games — [Steam](https://store.steampowered.com).
 - Code editor / IDE — [Sublime Text](https://www.sublimetext.com) + [my customizations](./Software/SublimeText.md) and [VS Code](https://code.visualstudio.com) + [my customizations](./Software/VSCode.md).
+- [Zed setup](./Software/Zed.md).
 - Everything related to maths — [Mathematica](https://www.wolfram.com/mathematica).
 - Markdown editor — I liked [Typora](https://typora.io/) when it was free, now I just use ~~Notion~~ [Yonote](https://yonote.ru/).
 - [LaTeX](https://www.google.com/search?q=what+is+LaTeX) — [TeXlive](https://www.tug.org/texlive).

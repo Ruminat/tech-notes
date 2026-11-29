@@ -1,0 +1,17 @@
+[
+  {
+    "context": "Pane",
+    "bindings": {
+      "ctrl-tab": "pane::ActivateNextItem",
+      "ctrl-shift-tab": "pane::ActivatePreviousItem"
+    }
+  },
+  {
+    "context": "Editor && mode == full",
+    "use_key_equivalents": true,
+    "bindings": {
+      "cmd-shift-d": "editor::DuplicateLineDown",
+      "ctrl-shift-down": "editor::AddSelectionBelow"
+    }
+  }
+]

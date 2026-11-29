@@ -1,0 +1,19 @@
+{
+  "base_keymap": "VSCode",
+  "disable_ai": true,
+  "ui_font_family": ".SystemUIFont",
+  "ui_font_size": 16,
+  "buffer_font_family": "Fira Code",
+  "buffer_font_size": 14,
+  "theme": "Monokai-og",
+  "auto_install_extensions": {
+    "monokai-og": true
+  },
+  "languages": {
+    "Markdown": {
+      "soft_wrap": "bounded",
+      "preferred_line_length": 80,
+      "format_on_save": "off"
+    }
+  }
+}
