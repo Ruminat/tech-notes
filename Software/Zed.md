@@ -2,11 +2,11 @@
 
 #### Setup on macOS
 
-- Merge [settings.json](./Zed/settings.json) into `~/.config/zed/settings.json`, then restart Zed to install the theme. The editor uses Fira Code at size 14 and the [VSCode Dark Modern theme](https://zed.dev/extensions/vscode-dark-modern). The `disable_ai` setting turns off Zed’s AI features, including the Agent panel, inline assistant, and edit predictions.
+- Install [JetBrains Mono](https://www.jetbrains.com/lp/mono/) and merge [settings.json](./Zed/settings.json) into `~/.config/zed/settings.json`. The editor uses JetBrains Mono at size 14 and Zed’s built-in One Dark theme. The `disable_ai` setting turns off Zed’s AI features, including the Agent panel, inline assistant, and edit predictions.
 - The interface uses the macOS system font and a UI scale of 16 for text and icons.
 - Copy [keymap.json](./Zed/keymap.json) to `~/.config/zed/keymap.json` or merge it with existing bindings. The base keymap is VS Code. `Ctrl+Tab` and `Ctrl+Shift+Tab` switch tabs in the current pane. `Cmd+Shift+D` duplicates the current line in the editor. `Ctrl+Shift+↓` adds a cursor on the line below.
 
-The font and size come from the local Sublime Text preferences. The custom shortcuts come from the local VS Code keymap.
+The editor font size comes from the local Sublime Text preferences. The custom shortcuts come from the local VS Code keymap.
 
 #### Edit CLI prompts in Zed
 
