@@ -1,9 +1,16 @@
 ### VS Code
 
-**My settings**:
+**My settings** (`Preferences: Open User Settings (JSON)`):
 
-```javascript
+```jsonc
 {
+  "chat.disableAIFeatures": true,
+  "extensions.allowed": {
+    "*": true,
+    "anthropic.claude-code": false,
+    "openai.chatgpt": false,
+    "openai.codex-audio": false
+  },
   "editor.fontSize": 12,
   "editor.fontFamily": "JetBrains Mono Regular",
   "editor.fontLigatures": true,
@@ -55,6 +62,8 @@
   "git.ignoreRebaseWarning": true
 }
 ```
+
+I run agents in the terminal. `chat.disableAIFeatures` disables the built-in Copilot features. `extensions.allowed` disables the listed extensions even when installed and allows other extensions. [Copilot settings](https://code.visualstudio.com/docs/setup/copilot#_remove-ai-features-from-vs-code) · [Extension settings](https://code.visualstudio.com/docs/enterprise/extensions#_configure-allowed-extensions)
 
 **My keyboard shortcuts**:
 
