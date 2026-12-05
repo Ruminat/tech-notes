@@ -31,3 +31,15 @@ Install the ones that are not in the choco:
 [app]
 hotkey_run = Alt+Space
 ```
+
+## File Explorer folder view
+
+In Details view, select **Sort → Group by → None**, then sort by **Name** in ascending order. This puts folders before files and removes the group headers from arrow-key navigation. File Explorer’s built-in grouping has interactive headers.
+
+Run [SetExplorerFolderView.ps1](./SetExplorerFolderView.ps1) from Windows PowerShell to apply this view to standard folders for the current user. It updates the folder templates and saved views, with a registry backup in `%LOCALAPPDATA%\Codex`. Sign out and back in if Explorer is still using a cached view.
+
+## File Explorer startup
+
+Open File Explorer's **Options** and set **Open File Explorer to** to **This PC**. This is the page opened by `Win+E`.
+
+To have new windows open maximized, maximize the Explorer window before closing it. Explorer can reuse the last window state, so close it while maximized to keep that state for the next launch.

@@ -111,6 +111,14 @@ I run agents in the terminal. `chat.disableAIFeatures` disables the built-in Cop
   {
     "key": "ctrl+alt+w",
     "command": "workbench.action.closeOtherEditors"
+  },
+  {
+    "key": "ctrl+o",
+    "command": "workbench.action.files.openFolder"
+  },
+  {
+    "key": "ctrl+k ctrl+o",
+    "command": "workbench.action.files.openFile"
   }
 ]
 ```

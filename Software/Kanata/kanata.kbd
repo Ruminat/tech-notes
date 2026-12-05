@@ -1,0 +1,15 @@
+(defsrc
+  caps lalt lsft rsft -
+)
+
+(defalias
+  lang (multi lalt lsft)
+  dash (switch
+    ((and lalt (or lsft rsft))) (multi (unmod (lalt lsft rsft) nop0) (macro 10 (unicode U+2014))) break
+    () - break
+  )
+)
+
+(deflayer base
+  @lang lalt lsft rsft @dash
+)

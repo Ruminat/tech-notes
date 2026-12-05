@@ -21,9 +21,11 @@ Open the command palette with `Cmd+Shift+P`.
 - `outline panel: toggle focus` opens the panel for navigating headings.
 - `markdown: open preview to the side` opens the rendered document beside the editor.
 
-#### Prompt snippets
+#### Snippets
 
 Copy [snippets.json](./Zed/snippets.json) to `~/.config/zed/snippets/snippets.json` or merge it with existing snippets. Type a prefix and select the snippet from completions in any file type.
+
+On Windows, the global snippet file is `%APPDATA%\Zed\snippets\snippets.json`. Type `-` or `tire` and select the em dash snippet to insert `—` (U+2014).
 
 | Model | Extra high | High | Medium |
 | --- | --- | --- | --- |

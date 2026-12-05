@@ -94,5 +94,9 @@
   "haikum": {
     "prefix": "haikum",
     "body": ["Haiku subagent on medium effort"]
+  },
+  "Em dash": {
+    "prefix": ["-", "tire"],
+    "body": ["—"]
   }
 }

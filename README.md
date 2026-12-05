@@ -20,6 +20,7 @@ Reusable AI/cursor rules distilled from real project conventions — not generic
 - Games — [Steam](https://store.steampowered.com).
 - Code editor / IDE — [Sublime Text](https://www.sublimetext.com) + [my customizations](./Software/SublimeText.md) and [VS Code](https://code.visualstudio.com) + [my customizations](./Software/VSCode.md).
 - [Zed setup](./Software/Zed.md).
+- [Codex CLI setup](./Software/Codex.md).
 - Everything related to maths — [Mathematica](https://www.wolfram.com/mathematica).
 - Markdown editor — I liked [Typora](https://typora.io/) when it was free, now I just use ~~Notion~~ [Yonote](https://yonote.ru/).
 - [LaTeX](https://www.google.com/search?q=what+is+LaTeX) — [TeXlive](https://www.tug.org/texlive).
@@ -28,6 +29,8 @@ Reusable AI/cursor rules distilled from real project conventions — not generic
 
 Here's a ready-to-use [start guide](./Windows/FreshStart.md).
 
+- [Windows Terminal setup](./Windows/Terminal.md).
+- [Kanata keyboard shortcuts](./Software/Kanata.md).
 - Image viewer — [IrfanView](https://www.irfanview.com) with plugins.
 - PDF/fb2 viewer — [SumatraPDF](https://www.sumatrapdfreader.org).
 - djvu viewer — [WinDjView](https://windjview.sourceforge.io).
